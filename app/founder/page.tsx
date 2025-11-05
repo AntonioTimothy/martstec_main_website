@@ -11,7 +11,7 @@ export default function FounderPage() {
         <div className="container mx-auto px-4">
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
             <div className="relative">
-              <img src="/african-artist-sculptor-designer-portrait.jpg" alt="Martin Mbuta - Founder" className="rounded-2xl shadow-2xl" />
+              <img src="/martin.png" alt="Martin Mbuta - Founder" className="rounded-2xl shadow-2xl" />
               <div className="absolute -bottom-6 -right-6 rounded-xl bg-secondary p-6 shadow-xl">
                 <p className="text-3xl font-bold text-secondary-foreground">26+</p>
                 <p className="text-sm text-secondary-foreground/80">Years Experience</p>

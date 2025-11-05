@@ -5,6 +5,7 @@ import { useState } from "react"
 import { Button } from "@/components/ui/button"
 import { Menu, X, Sparkles } from "lucide-react"
 import { cn } from "@/lib/utils"
+import Image from "next/image"
 
 export function Navigation() {
   const [isOpen, setIsOpen] = useState(false)
@@ -23,11 +24,19 @@ export function Navigation() {
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2">
-            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary">
-              <Sparkles className="h-6 w-6 text-primary-foreground" />
-            </div>
-            <span className="text-xl font-bold text-primary">MARTSTEC</span>
+          <Link 
+            href="/" 
+            className="flex items-center gap-3 group transition-opacity hover:opacity-90"
+          >
+            <Image
+              src="/logo.svg"
+              alt="Martstec"
+              width={100}
+              height={100}
+              className="transition-transform duration-200 group-hover:scale-105"
+              priority
+            />
+            
           </Link>
 
           {/* Desktop Navigation */}
